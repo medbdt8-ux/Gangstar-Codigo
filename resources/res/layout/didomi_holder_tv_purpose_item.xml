@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/layout_ctv_purpose_item"
+    android:background="@drawable/didomi_tv_bg_recycle_view"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:descendantFocusability="blocksDescendants"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/didomi_tv_preferences_item_height"
+    android:layout_marginBottom="@dimen/didomi_tv_purposes_margin_bottom"
+    android:paddingStart="@dimen/didomi_tv_preferences_item_padding_start"
+    android:paddingEnd="@dimen/didomi_tv_preferences_item_padding_end">
+    <TextView
+        android:textSize="13sp"
+        android:textColor="@color/didomi_se_ctv_holder_text"
+        android:id="@+id/text_ctv_purpose_item_title"
+        android:duplicateParentState="true"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="2"
+        android:layout_weight="1"
+        style="@style/DidomiTVTextAction"/>
+    <TextView
+        android:textColor="@color/didomi_se_ctv_holder_text"
+        android:id="@+id/text_ctv_purpose_item_status"
+        android:duplicateParentState="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        style="@style/DidomiTVTextActionStatus"/>
+    <ImageView
+        android:background="@android:color/transparent"
+        android:duplicateParentState="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:adjustViewBounds="true"
+        android:importantForAccessibility="no"
+        app:srcCompat="@drawable/didomi_ic_tv_arrow_right"
+        app:tint="@color/didomi_se_ctv_holder_arrow"/>
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@mipmap/icon"
+        android:enabled="true"
+        android:shortcutId="iap"
+        android:shortcutShortLabel="@string/static_IAP_shortcut_short_label"
+        android:shortcutLongLabel="@string/static_IAP_shortcut_long_label"
+        android:shortcutDisabledMessage="@string/static_shortcut_disabled"
+        android:roundIcon="@mipmap/icon">
+        <intent
+            android:targetPackage="com.gameloft.android.ANMP.GloftGGHM"
+            android:action="android.intent.action.MAIN"
+            android:targetClass="com.gameloft.android.ANMP.GloftGGHM.MainActivity">
+            <extra
+                android:name="shortcutAction"
+                android:value="GoToIAPStore"/>
+        </intent>
+    </shortcut>
+    <shortcut
+        android:icon="@mipmap/icon"
+        android:enabled="true"
+        android:shortcutId="dailyBonus"
+        android:shortcutShortLabel="@string/static_daily_bonus_shortcut_short_label"
+        android:shortcutLongLabel="@string/static_daily_bonus_shortcut_long_label"
+        android:shortcutDisabledMessage="@string/static_shortcut_disabled"
+        android:roundIcon="@mipmap/icon">
+        <intent
+            android:targetPackage="com.gameloft.android.ANMP.GloftGGHM"
+            android:action="android.intent.action.MAIN"
+            android:targetClass="com.gameloft.android.ANMP.GloftGGHM.MainActivity">
+            <extra
+                android:name="shortcutAction"
+                android:value="GoToDailyBonus"/>
+        </intent>
+    </shortcut>
+</shortcuts>

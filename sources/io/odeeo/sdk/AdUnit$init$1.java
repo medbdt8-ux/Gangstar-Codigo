@@ -1,0 +1,48 @@
+package io.odeeo.sdk;
+
+import kotlin.ResultKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+/* JADX INFO: loaded from: classes10.dex */
+@kotlin.coroutines.jvm.internal.c(c = "io.odeeo.sdk.AdUnit$init$1", f = "AdUnit.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+public final class AdUnit$init$1 extends SuspendLambda implements oc.p {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public int f76505a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ AdUnit f76506b;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public AdUnit$init$1(AdUnit adUnit, jc.c<? super AdUnit$init$1> cVar) {
+        super(2, cVar);
+        this.f76506b = adUnit;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    @NotNull
+    public final jc.c<kotlin.m> create(@Nullable Object obj, @NotNull jc.c<?> cVar) {
+        return new AdUnit$init$1(this.f76506b, cVar);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    @Nullable
+    public final Object invokeSuspend(@NotNull Object obj) {
+        kotlin.coroutines.intrinsics.a.getCOROUTINE_SUSPENDED();
+        if (this.f76505a != 0) {
+            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+        }
+        ResultKt.throwOnFailure(obj);
+        this.f76506b.K.onCreate();
+        this.f76506b.K.onStart();
+        return kotlin.m.f77947a;
+    }
+
+    @Override // oc.p
+    @Nullable
+    public final Object invoke(@NotNull kotlinx.coroutines.s sVar, @Nullable jc.c<? super kotlin.m> cVar) {
+        return ((AdUnit$init$1) create(sVar, cVar)).invokeSuspend(kotlin.m.f77947a);
+    }
+}

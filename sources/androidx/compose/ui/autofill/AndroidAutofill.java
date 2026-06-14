@@ -1,0 +1,75 @@
+package androidx.compose.ui.autofill;
+
+import android.graphics.Rect;
+import android.view.View;
+import android.view.autofill.AutofillManager;
+import androidx.annotation.RequiresApi;
+import androidx.compose.ui.ExperimentalComposeUiApi;
+import androidx.compose.ui.graphics.RectHelper_androidKt;
+import d.c;
+import d.d;
+import kotlin.jvm.internal.Intrinsics;
+import org.jetbrains.annotations.NotNull;
+
+/* JADX INFO: loaded from: classes.dex */
+@RequiresApi(26)
+@ExperimentalComposeUiApi
+public final class AndroidAutofill implements Autofill {
+
+    @NotNull
+    private final AutofillManager autofillManager;
+
+    @NotNull
+    private final AutofillTree autofillTree;
+
+    @NotNull
+    private final View view;
+
+    public AndroidAutofill(@NotNull View view, @NotNull AutofillTree autofillTree) {
+        Intrinsics.checkNotNullParameter(view, "view");
+        Intrinsics.checkNotNullParameter(autofillTree, "autofillTree");
+        this.view = view;
+        this.autofillTree = autofillTree;
+        AutofillManager autofillManagerA = d.a(view.getContext().getSystemService(c.a()));
+        if (autofillManagerA == null) {
+            throw new IllegalStateException("Autofill service could not be located.");
+        }
+        this.autofillManager = autofillManagerA;
+        view.setImportantForAutofill(1);
+    }
+
+    @Override // androidx.compose.ui.autofill.Autofill
+    public void cancelAutofillForNode(@NotNull AutofillNode autofillNode) {
+        Intrinsics.checkNotNullParameter(autofillNode, "autofillNode");
+        this.autofillManager.notifyViewExited(this.view, autofillNode.getId());
+    }
+
+    @NotNull
+    public final AutofillManager getAutofillManager() {
+        return this.autofillManager;
+    }
+
+    @NotNull
+    public final AutofillTree getAutofillTree() {
+        return this.autofillTree;
+    }
+
+    @NotNull
+    public final View getView() {
+        return this.view;
+    }
+
+    @Override // androidx.compose.ui.autofill.Autofill
+    public void requestAutofillForNode(@NotNull AutofillNode autofillNode) {
+        Rect androidRect;
+        Intrinsics.checkNotNullParameter(autofillNode, "autofillNode");
+        AutofillManager autofillManager = this.autofillManager;
+        View view = this.view;
+        int id2 = autofillNode.getId();
+        androidx.compose.ui.geometry.Rect boundingBox = autofillNode.getBoundingBox();
+        if (boundingBox == null || (androidRect = RectHelper_androidKt.toAndroidRect(boundingBox)) == null) {
+            throw new IllegalStateException("requestAutofill called before onChildPositioned()");
+        }
+        autofillManager.notifyViewEntered(view, id2, androidRect);
+    }
+}

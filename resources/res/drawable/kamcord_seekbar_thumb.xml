@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="ring"
+    android:useLevel="false"
+    android:innerRadius="0dp"
+    android:thickness="5dp">
+    <solid android:color="#ffbbbbbb"/>
+    <stroke
+        android:width="4dp"
+        android:color="#ffeeeeee"/>
+    <size
+        android:height="14dp"
+        android:width="14dp"/>
+</shape>

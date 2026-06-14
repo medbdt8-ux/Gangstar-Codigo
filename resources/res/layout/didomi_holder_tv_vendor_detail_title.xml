@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/didomi_tv_background_a"
+    android:focusable="true"
+    android:descendantFocusability="blocksDescendants"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:accessibilityHeading="true">
+    <TextView
+        android:id="@+id/text_ctv_vendor_detail_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="17dp"
+        android:alpha="0.8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/DidomiTVTextHeadingLarge"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="@color/didomi_tv_info_tag"
+        android:layout_gravity="center_vertical"
+        android:id="@+id/text_ctv_vendor_detail_title_iabtcf_tag"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/didomi_iab_tag"
+        android:layout_marginStart="30dp"
+        app:layout_constraintBottom_toBottomOf="@+id/text_ctv_vendor_detail_title"
+        app:layout_constraintStart_toEndOf="@+id/text_ctv_vendor_detail_title"
+        app:layout_constraintTop_toTopOf="@+id/text_ctv_vendor_detail_title"
+        style="@style/DidomiTVTextAction"/>
+    <View
+        android:background="@drawable/didomi_tv_gradient_top"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/didomi_tv_preferences_foreground_height_default"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

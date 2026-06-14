@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d초 빨리 감기</item>
+        <item quantity="other">%d초 빨리 감기</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d초 되감기</item>
+        <item quantity="other">%d초 되감기</item>
+    </plurals>
+    <plurals name="kamcordFeaturedVideosCount">
+        <item quantity="other"> · %d 비디오</item>
+    </plurals>
+    <plurals name="kamcordFollowers">
+        <item quantity="other">%d 팔로워</item>
+    </plurals>
+    <plurals name="kamcordFollowersSansCount">
+        <item quantity="other">팔로워</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeDays">
+        <item quantity="other">%d 일 전</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeHours">
+        <item quantity="other">%d 시간 전</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMinutes">
+        <item quantity="other">%d 분 전</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMonths">
+        <item quantity="other">%d 개월 전</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeSeconds">
+        <item quantity="other">%d 초 전</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeYears">
+        <item quantity="other">%d 년 전</item>
+    </plurals>
+    <plurals name="kamcordVideosSansCount">
+        <item quantity="other">비디오</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">새 알림 %d개</item>
+        <item quantity="other">새 알림 %d개</item>
+    </plurals>
+</resources>

@@ -1,0 +1,163 @@
+package com.iab.omid.library.unity3d.internal;
+
+import android.os.Handler;
+import android.os.Looper;
+import android.text.TextUtils;
+import android.webkit.WebView;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
+import com.iab.omid.library.unity3d.adsession.ErrorType;
+import com.ironsource.C3411b4;
+import org.json.JSONObject;
+
+/* JADX INFO: loaded from: classes7.dex */
+public class g {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private static g f33891a = new g();
+
+    class a implements Runnable {
+
+        /* JADX INFO: renamed from: a, reason: collision with root package name */
+        final /* synthetic */ WebView f33892a;
+
+        /* JADX INFO: renamed from: b, reason: collision with root package name */
+        final /* synthetic */ String f33893b;
+
+        a(WebView webView, String str) {
+            this.f33892a = webView;
+            this.f33893b = str;
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            g.this.c(this.f33892a, this.f33893b);
+        }
+    }
+
+    private g() {
+    }
+
+    public static final g a() {
+        return f33891a;
+    }
+
+    public void b(WebView webView, String str) {
+        a(webView, "publishImpressionEvent", str);
+    }
+
+    public void c(WebView webView, String str, String str2) {
+        if (str == null || TextUtils.isEmpty(str2)) {
+            return;
+        }
+        c(webView, "(function() {this.omidVerificationProperties = this.omidVerificationProperties || {};Object.defineProperty(this.omidVerificationProperties, 'injectionId', {get: function() {var currentScript = document && document.currentScript;return currentScript && currentScript.getAttribute('data-injection-id');}, configurable: true});var script = document.createElement('script');script.setAttribute(\"type\",\"text/javascript\");script.setAttribute(\"src\",\"%SCRIPT_SRC%\");script.setAttribute(\"data-injection-id\",\"%INJECTION_ID%\");document.body.appendChild(script);})();".replace("%SCRIPT_SRC%", str).replace("%INJECTION_ID%", str2));
+    }
+
+    public void a(WebView webView, String str) {
+        a(webView, "finishSession", str);
+    }
+
+    public void b(WebView webView, String str, String str2) {
+        a(webView, "setState", str2, str);
+    }
+
+    public boolean c(WebView webView, String str) {
+        if (webView == null || TextUtils.isEmpty(str)) {
+            return false;
+        }
+        try {
+            webView.evaluateJavascript(str, null);
+            return true;
+        } catch (IllegalStateException unused) {
+            webView.loadUrl("javascript: " + str);
+            return true;
+        }
+    }
+
+    public void a(WebView webView, String str, float f10) {
+        a(webView, "setDeviceVolume", Float.valueOf(f10), str);
+    }
+
+    public void b(WebView webView, String str, @Nullable JSONObject jSONObject) {
+        a(webView, "publishLoadedEvent", jSONObject, str);
+    }
+
+    public void a(WebView webView, String str, ErrorType errorType, String str2) {
+        a(webView, "error", errorType.toString(), str2, str);
+    }
+
+    public void a(WebView webView, String str, String str2) {
+        a(webView, "setNativeViewHierarchy", str2, str);
+    }
+
+    public void a(WebView webView, String str, String str2, @Nullable JSONObject jSONObject) {
+        a(webView, "publishMediaEvent", str2, jSONObject, str);
+    }
+
+    public void a(WebView webView, String str, JSONObject jSONObject) {
+        a(webView, C3411b4.a.f36529f, jSONObject, str);
+    }
+
+    public void a(WebView webView, String str, JSONObject jSONObject, JSONObject jSONObject2, JSONObject jSONObject3) {
+        a(webView, "startSession", str, jSONObject, jSONObject2, jSONObject3);
+    }
+
+    @VisibleForTesting
+    void a(WebView webView, String str, Object... objArr) {
+        if (webView == null) {
+            com.iab.omid.library.unity3d.utils.d.a("The WebView is null for " + str);
+            return;
+        }
+        StringBuilder sb2 = new StringBuilder(128);
+        sb2.append("if(window.omidBridge!==undefined){omidBridge.");
+        sb2.append(str);
+        sb2.append("(");
+        a(sb2, objArr);
+        sb2.append(")}");
+        a(webView, sb2);
+    }
+
+    @VisibleForTesting
+    void a(WebView webView, StringBuilder sb2) {
+        String string = sb2.toString();
+        Handler handler = webView.getHandler();
+        if (handler == null || Looper.myLooper() == handler.getLooper()) {
+            c(webView, string);
+        } else {
+            handler.post(new a(webView, string));
+        }
+    }
+
+    public void a(WebView webView, @NonNull JSONObject jSONObject) {
+        a(webView, "setLastActivity", jSONObject);
+    }
+
+    @VisibleForTesting
+    void a(StringBuilder sb2, Object[] objArr) {
+        String string;
+        if (objArr == null || objArr.length <= 0) {
+            return;
+        }
+        for (Object obj : objArr) {
+            if (obj == null) {
+                string = "null";
+            } else {
+                if (obj instanceof String) {
+                    string = obj.toString();
+                    if (!string.startsWith("{")) {
+                        sb2.append('\"');
+                        sb2.append(string);
+                        sb2.append('\"');
+                    }
+                } else {
+                    sb2.append(obj);
+                }
+                sb2.append(",");
+            }
+            sb2.append(string);
+            sb2.append(",");
+        }
+        sb2.setLength(sb2.length() - 1);
+    }
+}

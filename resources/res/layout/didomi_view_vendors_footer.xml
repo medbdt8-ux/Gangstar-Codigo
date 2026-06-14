@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:paddingTop="25dp"
+    android:clipToPadding="false"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp">
+    <TextView
+        android:id="@+id/vendors_subtext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        style="@style/DidomiTextSmallPlus"/>
+    <Button
+        android:id="@+id/button_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        style="@style/DidomiActionButton"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/vendor_logo_bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="13dp"
+        android:layout_marginBottom="12dp"
+        app:srcCompat="@drawable/didomi_privacy_management_logo"/>
+</LinearLayout>

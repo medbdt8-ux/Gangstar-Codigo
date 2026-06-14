@@ -1,0 +1,13 @@
+package com.instagram.common.viewpoint.core;
+
+/* JADX INFO: renamed from: com.facebook.ads.redexgen.X.4f, reason: invalid class name and case insensitive filesystem */
+/* JADX INFO: loaded from: assets/audience_network/classes2.dex */
+public interface InterfaceC15544f {
+    public static final InterfaceC15544f A00 = new C3266pM();
+
+    void A6H(String str, String str2);
+
+    void A9t(String str, String str2);
+
+    void AKm(String str, String str2);
+}

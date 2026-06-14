@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@color/kamcordButtonInactive"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <Button
+        android:id="@+id/delete"
+        android:padding="10dp"
+        android:layout_width="@dimen/kamcordEditVideoWidth"
+        android:layout_height="wrap_content"
+        android:text="@string/kamcordDeleteVideo"
+        style="@style/KamcordButton.Gray"/>
+    <View
+        android:background="#fff"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+    <Button
+        android:id="@+id/privatePublic"
+        android:padding="10dp"
+        android:layout_width="@dimen/kamcordEditVideoWidth"
+        android:layout_height="wrap_content"
+        style="@style/KamcordButton.Gray"/>
+</LinearLayout>

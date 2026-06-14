@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">กรอไปข้างหน้า %d วินาที</item>
+        <item quantity="other">กรอไปข้างหน้า %d วินาที</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">กรอกลับ %d วินาที</item>
+        <item quantity="other">กรอกลับ %d วินาที</item>
+    </plurals>
+    <plurals name="kamcordFeaturedVideosCount">
+        <item quantity="other"> · %d วิดีโอ</item>
+    </plurals>
+    <plurals name="kamcordFollowers">
+        <item quantity="other">%d ผู้ติดตาม</item>
+    </plurals>
+    <plurals name="kamcordFollowersSansCount">
+        <item quantity="other">ผู้ติดตาม</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeDays">
+        <item quantity="other">%d วันที่ผ่านมา</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeHours">
+        <item quantity="other">%d ชั่วโมงที่ผ่านมา</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMinutes">
+        <item quantity="other">%d นาทีที่ผ่านมา</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMonths">
+        <item quantity="other">%d เดือนที่ผ่านมา</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeSeconds">
+        <item quantity="other">%d วินาทีที่ผ่านมา</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeYears">
+        <item quantity="other">%d ปีที่ผ่านมา</item>
+    </plurals>
+    <plurals name="kamcordVideosSansCount">
+        <item quantity="other">วิดีโอ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+</resources>

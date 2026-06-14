@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Перемотать на %d секунду вперед</item>
+        <item quantity="few">Перемотать на %d секунды вперед</item>
+        <item quantity="many">Перемотать на %d секунд вперед</item>
+        <item quantity="other">Перемотать на %d секунды вперед</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Перемотать на %d секунду назад</item>
+        <item quantity="few">Перемотать на %d секунды назад</item>
+        <item quantity="many">Перемотать на %d секунд назад</item>
+        <item quantity="other">Перемотать на %d секунды назад</item>
+    </plurals>
+    <plurals name="kamcordFeaturedVideosCount">
+        <item quantity="one"> · %d видео</item>
+        <item quantity="few"> · %d видео</item>
+        <item quantity="many"> · %d видео</item>
+        <item quantity="other"> · %d видео</item>
+    </plurals>
+    <plurals name="kamcordFollowers">
+        <item quantity="one">%d Подписчик</item>
+        <item quantity="few">%d Подписчик.</item>
+        <item quantity="many">%d Подписчик.</item>
+        <item quantity="other">%d Подписчик.</item>
+    </plurals>
+    <plurals name="kamcordFollowersSansCount">
+        <item quantity="one">Подписчик</item>
+        <item quantity="few">Подписчик.</item>
+        <item quantity="many">Подписчик.</item>
+        <item quantity="other">Подписчик.</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeDays">
+        <item quantity="one">%d день назад</item>
+        <item quantity="few">%d дня назад</item>
+        <item quantity="many">%d дней назад</item>
+        <item quantity="other">%d дней назад</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeHours">
+        <item quantity="one">%d час назад</item>
+        <item quantity="few">%d часа назад</item>
+        <item quantity="many">%d часов назад</item>
+        <item quantity="other">%d часов назад</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMinutes">
+        <item quantity="one">%d минуту назад</item>
+        <item quantity="few">%d минут назад</item>
+        <item quantity="many">%d минуты назад</item>
+        <item quantity="other">%d минуты назад</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMonths">
+        <item quantity="one">%d месяц назад</item>
+        <item quantity="few">%d месяца назад</item>
+        <item quantity="many">%d месяцев назад</item>
+        <item quantity="other">%d месяцев назад</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeSeconds">
+        <item quantity="one">%d секунду назад</item>
+        <item quantity="few">%d секунд назад</item>
+        <item quantity="many">%d секунды назад</item>
+        <item quantity="other">%d секунда назад</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeYears">
+        <item quantity="one">%d год назад</item>
+        <item quantity="few">%d лет назад</item>
+        <item quantity="many">%d года назад</item>
+        <item quantity="other">%d года назад</item>
+    </plurals>
+    <plurals name="kamcordVideosSansCount">
+        <item quantity="one">Видео</item>
+        <item quantity="few">Видео</item>
+        <item quantity="many">Видео</item>
+        <item quantity="other">Видео</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+</resources>

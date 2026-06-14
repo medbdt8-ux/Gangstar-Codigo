@@ -1,0 +1,10 @@
+package com.google.common.collect;
+
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes6.dex */
+abstract class ArrayListMultimapGwtSerializationDependencies<K, V> extends AbstractListMultimap<K, V> {
+    ArrayListMultimapGwtSerializationDependencies(Map map) {
+        super(map);
+    }
+}

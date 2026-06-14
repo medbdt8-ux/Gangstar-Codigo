@@ -1,0 +1,15 @@
+package com.instagram.common.viewpoint.core;
+
+/* JADX INFO: loaded from: assets/audience_network/classes2.dex */
+public class JF extends AbstractRunnableC2250Wc {
+    public final /* synthetic */ AnonymousClass62 A00;
+
+    public JF(AnonymousClass62 anonymousClass62) {
+        this.A00 = anonymousClass62;
+    }
+
+    @Override // com.instagram.common.viewpoint.core.AbstractRunnableC2250Wc
+    public final void A07() {
+        this.A00.A06.AAn();
+    }
+}

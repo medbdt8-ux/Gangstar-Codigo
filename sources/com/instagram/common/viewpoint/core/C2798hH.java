@@ -1,0 +1,18 @@
+package com.instagram.common.viewpoint.core;
+
+/* JADX INFO: renamed from: com.facebook.ads.redexgen.X.hH, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: assets/audience_network/classes2.dex */
+public class C2798hH implements NM {
+    public final /* synthetic */ C2793hC A00;
+    public final /* synthetic */ UK A01;
+
+    public C2798hH(C2793hC c2793hC, UK uk) {
+        this.A00 = c2793hC;
+        this.A01 = uk;
+    }
+
+    @Override // com.instagram.common.viewpoint.core.NM
+    public final void ADM() {
+        this.A01.A1o(true, true);
+    }
+}

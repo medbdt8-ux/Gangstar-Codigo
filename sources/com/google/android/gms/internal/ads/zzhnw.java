@@ -1,0 +1,27 @@
+package com.google.android.gms.internal.ads;
+
+import java.math.BigInteger;
+import java.security.GeneralSecurityException;
+
+/* JADX INFO: loaded from: classes6.dex */
+final /* synthetic */ class zzhnw implements zzhgg {
+    static final /* synthetic */ zzhnw zza = new zzhnw();
+
+    private /* synthetic */ zzhnw() {
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzhgg
+    public final /* synthetic */ Object zza() throws GeneralSecurityException {
+        zzhnb zzhnbVar = zzhoh.zza;
+        BigInteger bigInteger = zzhpf.zza;
+        zzhpc zzhpcVar = new zzhpc(null);
+        zzhpd zzhpdVar = zzhpd.zzc;
+        zzhpcVar.zzd(zzhpdVar);
+        zzhpcVar.zze(zzhpdVar);
+        zzhpcVar.zzf(64);
+        zzhpcVar.zza(4096);
+        zzhpcVar.zzb(zzhpf.zza);
+        zzhpcVar.zzc(zzhpe.zza);
+        return zzhpcVar.zzg();
+    }
+}

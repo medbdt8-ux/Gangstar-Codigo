@@ -1,0 +1,19 @@
+package com.google.android.gms.internal.ads;
+
+/* JADX INFO: loaded from: classes6.dex */
+public final class zzdti implements zzifh {
+    private final zzifq zza;
+
+    private zzdti(zzifq zzifqVar, zzifq zzifqVar2) {
+        this.zza = zzifqVar;
+    }
+
+    public static zzdti zza(zzifq zzifqVar, zzifq zzifqVar2) {
+        return new zzdti(zzifqVar, zzifqVar2);
+    }
+
+    @Override // com.google.android.gms.internal.ads.zzifw, com.google.android.gms.internal.ads.zzifv
+    public final /* bridge */ /* synthetic */ Object zzb() {
+        return new zzdgn((zzdtx) this.zza.zzb(), zzfjn.zzc());
+    }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<io.didomi.sdk.view.ctv.KeyInterceptFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_ctv_vendor_detail"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include layout="@layout/didomi_view_tv_secondary_background"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/list_ctv_vendor_detail"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:clipToPadding="false"
+        android:descendantFocusability="beforeDescendants"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="@dimen/didomi_tv_preferences_padding_start"
+        android:paddingEnd="0dp"/>
+    <View
+        android:layout_gravity="bottom"
+        android:background="@drawable/didomi_tv_gradient_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/didomi_tv_preferences_foreground_height_default"
+        android:layout_marginStart="@dimen/didomi_tv_shadow"/>
+</io.didomi.sdk.view.ctv.KeyInterceptFrameLayout>

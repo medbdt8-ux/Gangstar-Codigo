@@ -1,0 +1,78 @@
+package com.hyprmx.android.sdk.footer;
+
+import android.graphics.Bitmap;
+import com.hyprmx.android.sdk.footer.FooterContract;
+import com.hyprmx.android.sdk.utility.HyprMXLog;
+import com.hyprmx.android.sdk.utility.j0;
+import com.hyprmx.android.sdk.utility.k0;
+import com.hyprmx.android.sdk.utility.u0;
+import com.hyprmx.android.sdk.utility.v0;
+import kotlin.ResultKt;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.m;
+import kotlinx.coroutines.BuildersKt;
+import kotlinx.coroutines.Dispatchers;
+import kotlinx.coroutines.s;
+import oc.p;
+
+/* JADX INFO: loaded from: classes7.dex */
+public final class c extends SuspendLambda implements p {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public int f31787a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ e f31788b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ f f31789c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c(e eVar, f fVar, jc.c cVar) {
+        super(2, cVar);
+        this.f31788b = eVar;
+        this.f31789c = fVar;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final jc.c create(Object obj, jc.c cVar) {
+        return new c(this.f31788b, this.f31789c, cVar);
+    }
+
+    @Override // oc.p
+    public final Object invoke(Object obj, Object obj2) {
+        return ((c) create((s) obj, (jc.c) obj2)).invokeSuspend(m.f77947a);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Object coroutine_suspended = kotlin.coroutines.intrinsics.a.getCOROUTINE_SUSPENDED();
+        int i10 = this.f31787a;
+        if (i10 == 0) {
+            ResultKt.throwOnFailure(obj);
+            k0 k0Var = this.f31788b.f31796d;
+            String str = this.f31789c.f31798a;
+            this.f31787a = 1;
+            k0Var.getClass();
+            obj = BuildersKt.withContext(Dispatchers.getIO(), new j0(k0Var, str, null), this);
+            if (obj == coroutine_suspended) {
+                return coroutine_suspended;
+            }
+        } else {
+            if (i10 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            ResultKt.throwOnFailure(obj);
+        }
+        v0 v0Var = (v0) obj;
+        if (v0Var instanceof u0) {
+            FooterContract.View view = this.f31788b.f31795c;
+            Bitmap bitmap = (Bitmap) ((u0) v0Var).f32289a;
+            f fVar = this.f31789c;
+            view.setIcon1(bitmap, fVar.f31800c, fVar.f31799b);
+        } else {
+            HyprMXLog.e("Unable to load footer icon1.");
+        }
+        return m.f77947a;
+    }
+}

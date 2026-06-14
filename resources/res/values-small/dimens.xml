@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gi_downloading_pading_h">80dp</dimen>
+    <dimen name="gi_notif_toast_image_padding">2dp</dimen>
+    <dimen name="gi_notif_toast_image_size">50dp</dimen>
+    <dimen name="gi_notif_toast_sizeH">80dp</dimen>
+    <dimen name="gi_notif_toast_text_size">11dp</dimen>
+    <dimen name="gi_text_size">16dp</dimen>
+    <dimen name="gi_text_tittle_size">24dp</dimen>
+</resources>

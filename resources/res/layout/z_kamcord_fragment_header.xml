@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/header"
+    android:background="#fff"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/header_back"
+        android:background="@drawable/kamcord_tabbar_back_selector"
+        android:padding="@dimen/kamcordTabbarBackPadding"
+        android:layout_width="@dimen/kamcordTabbarHeight"
+        android:layout_height="@dimen/kamcordTabbarHeight"
+        android:src="@drawable/kamcord_back_icon"
+        android:adjustViewBounds="true"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"/>
+    <TextView
+        android:textSize="24sp"
+        android:textColor="@color/kamcordTabbarTextColor"
+        android:gravity="center"
+        android:id="@+id/header_text"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/kamcordTabbarHeight"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

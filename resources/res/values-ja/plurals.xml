@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">%d 秒早送り</item>
+        <item quantity="other">%d 秒早送り</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">%d 秒巻き戻し</item>
+        <item quantity="other">%d 秒巻き戻し</item>
+    </plurals>
+    <plurals name="kamcordFeaturedVideosCount">
+        <item quantity="other">  · 動画%d本</item>
+    </plurals>
+    <plurals name="kamcordFollowers">
+        <item quantity="other">%d フォロワー</item>
+    </plurals>
+    <plurals name="kamcordFollowersSansCount">
+        <item quantity="other">フォロワー</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeDays">
+        <item quantity="other">%d 日前</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeHours">
+        <item quantity="other">%d 時間前</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMinutes">
+        <item quantity="other">%d分前</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeMonths">
+        <item quantity="other">%dか月前</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeSeconds">
+        <item quantity="other">%d秒前</item>
+    </plurals>
+    <plurals name="kamcordUploadTimeYears">
+        <item quantity="other">%d年前</item>
+    </plurals>
+    <plurals name="kamcordVideosSansCount">
+        <item quantity="other">ビデオ</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+</resources>

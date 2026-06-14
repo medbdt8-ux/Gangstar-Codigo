@@ -1,0 +1,10 @@
+package h3;
+
+import android.os.Bundle;
+import android.os.IInterface;
+import android.os.RemoteException;
+
+/* JADX INFO: loaded from: classes5.dex */
+public interface e extends IInterface {
+    void zzb(Bundle bundle) throws RemoteException;
+}

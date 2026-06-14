@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/kamcordActivityBackground"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        layout="@layout/z_kamcord_fragment_header"/>
+    <com.kamcord.android.ui.views.PullToRefreshGridView
+        android:id="@+id/list"
+        android:paddingBottom="@dimen/kamcordWatchPadding"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:listSelector="@android:color/transparent"
+        android:numColumns="1"
+        android:divider="@null"
+        android:layout_below="@+id/header"/>
+    <View
+        android:id="@+id/headerDropShadow"
+        android:background="@drawable/kamcord_drop_shadow_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_below="@+id/header"/>
+</RelativeLayout>

@@ -1,0 +1,5 @@
+package com.google.android.gms.stats;
+
+/* JADX INFO: loaded from: classes6.dex */
+public interface zzd {
+}

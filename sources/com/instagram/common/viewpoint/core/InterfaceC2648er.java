@@ -1,0 +1,7 @@
+package com.instagram.common.viewpoint.core;
+
+/* JADX INFO: renamed from: com.facebook.ads.redexgen.X.er, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: assets/audience_network/classes2.dex */
+public interface InterfaceC2648er {
+    double A9V();
+}

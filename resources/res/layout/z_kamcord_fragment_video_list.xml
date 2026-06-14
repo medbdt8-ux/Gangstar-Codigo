@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/kamcordActivityBackground"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <include
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        layout="@layout/z_kamcord_fragment_header"/>
+    <com.kamcord.android.ui.views.PullToRefreshGridView
+        android:id="@+id/list"
+        android:scrollbars="none"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="15dp"
+        android:listSelector="@android:color/transparent"
+        android:horizontalSpacing="@dimen/kamcordFeedVerticalSpacing"
+        android:verticalSpacing="@dimen/kamcordFeedVerticalSpacing"
+        android:numColumns="@integer/kamcordVideoFeedColumns"
+        android:divider="@null"
+        android:layout_below="@+id/header"/>
+    <View
+        android:id="@+id/headerDropShadow"
+        android:background="@drawable/kamcord_drop_shadow_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:layout_below="@+id/header"/>
+</RelativeLayout>

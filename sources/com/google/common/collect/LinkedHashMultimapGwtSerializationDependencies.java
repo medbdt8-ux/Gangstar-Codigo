@@ -1,0 +1,10 @@
+package com.google.common.collect;
+
+import java.util.Map;
+
+/* JADX INFO: loaded from: classes6.dex */
+abstract class LinkedHashMultimapGwtSerializationDependencies<K, V> extends AbstractSetMultimap<K, V> {
+    LinkedHashMultimapGwtSerializationDependencies(Map map) {
+        super(map);
+    }
+}
